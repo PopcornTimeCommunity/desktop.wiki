@@ -16,7 +16,7 @@ ISP Monitor Traffic | Nearly Impossible (SSL) | Very Likely (built-in VPN is slo
 Seeder (Upload Bandwidth) | Initial Upload Only | Seed While Watching
 Download Bandwidth | No Restrictions | Limited by Seeders
 Leecher Impact | No Impact | Direct Impact
-Selection | 263,000+ mirrors | [YTS](http://yify.is)
+Selection | 263,000+ mirrors | [YTS](http://yts.ph)
 TV Shows | Coming Soon! | Most
 Subtitles | Yes | Yes
 Mobile Downloading | Yes | Yes
@@ -28,7 +28,7 @@ Software Requirements | None Needed | Windows/Mac/Linux
 Chromecast Support | Coming Soon! | Yes
 Advertising | None | None
 Bloat/File Advertising | None | Often
-Release Updates | Usually 1 day late | [YIFY-dependent](http://yify.is/index.php/movie/yifi_filter)
+Release Updates | Usually 1 day late | [YIFY-dependent](http://yts.ph/movie/yifi_filter)
 
 &nbsp;
 
